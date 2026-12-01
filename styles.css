@@ -848,7 +848,7 @@ h2 {
   background:
     linear-gradient(rgba(10, 13, 9, 0.42), rgba(10, 13, 9, 0.82)),
     linear-gradient(90deg, rgba(16, 20, 13, 0.52), rgba(16, 20, 13, 0.16)),
-    url("assets/images/hero-boot.jpg") center/cover;
+    url("assets/images/hero-boot.png") center/cover;
 }
 
 .page-hero.hero-faq {
